@@ -1,0 +1,102 @@
+/* Light mode (default) */
+body {
+  background: #fff;
+  color: #000;
+}
+
+.navbar {
+  background: #fff !important;
+}
+
+.navbar .nav-link {
+  color: #000 !important;
+}
+
+/* Dark mode */
+body.dark-mode {
+  background: #121212 !important;
+  color: #fff !important;
+}
+
+body.dark-mode .navbar {
+  background: #1f1f1f !important;
+}
+
+body.dark-mode .nav-link {
+  color: #fff !important;
+}
+
+/* Light mode default bootstrap text-muted jaisa hi rahega */
+.text-muted {
+  color: #6c757d !important; 
+}
+
+/* Dark mode override */
+body.dark-mode .text-muted {
+  color: #b0b0b0 !important;  /* halka gray, readable in dark mode */
+}
+
+body.dark-mode p,
+body.dark-mode span,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+  color: #f5f5f5 !important; /* sabhi texts readable ho jaye */
+}
+
+/* 🌞 Default Light Mode (jo abhi hai usko chhodo, kuch aur change nahi karna) */
+.footer {
+  background-color: #f8f9fa; 
+  color: #6c757d; 
+}
+
+.footer a {
+  color: #6c757d;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #000;
+}
+
+/* 🌙 Dark Mode Footer */
+body.dark-mode .footer {
+  background-color: #121212; /* dark bg */
+  color:blue; /* halka gray text */
+}
+
+body.dark-mode .footer h2 {
+  color: blue; /* headings white */
+}
+
+body.dark-mode .footer a {
+  color:blue !important; /* links halka gray */
+}
+
+body.dark-mode .footer a:hover {
+  color: #fff !important; /* hover white */
+}
+
+body.dark-mode .footer .text-muted {
+  color: #aaa !important; /* muted text dark mode */
+}
+
+body.dark-mode .footer hr {
+  border-color: #444; /* halka gray divider */
+}
+
+/* FontAwesome icons dark mode */
+body.dark-mode .footer i {
+  color:blue;
+}
+
+body.dark-mode .footer i:hover {
+  color: #fff;
+}
+body.dark-mode .btn {
+    background-color: white;
+
+}

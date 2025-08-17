@@ -1,0 +1,71 @@
+.btn-black {
+  background-color: #000 !important;
+  border-color: #000 !important;
+  color: #fff !important;
+}
+.btn:hover{
+    background-color: black;
+}
+
+.explore-btn {
+  background-color: #387ed1;   /* Zerodha Blue */
+  color: #fff;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.explore-btn:hover {
+  background-color: black;   /* darker blue on hover */
+  transform: translateY(-2px); /* subtle lift effect */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.explore-btn:active {
+  transform: translateY(0px);  /* reset on click */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+.account-box {
+  border: 1px solid #cbd5e0;  /* thin border */
+  border-radius: 8px;         /* rounded corners */
+  transition: 0.2s ease-in-out;
+}
+
+.account-box:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* hover effect */
+  border-color: #3182ce;
+}
+
+.icon-wrapper {
+  background: #ebf8ff;   /* light blue background */
+  border-radius: 50%;    /* circle */
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  font-size: 18px;
+  color: #3182ce;
+}
+
+
+
+.back-col{
+  background-color: whitesmoke;
+
+}
+.step-img {
+  max-width: 550px;  
+  width: 100%;
+}
+
+.step-list li {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
