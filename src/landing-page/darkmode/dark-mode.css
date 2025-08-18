@@ -97,6 +97,10 @@ body.dark-mode .footer i:hover {
   color: #fff;
 }
 body.dark-mode .btn {
-    background-color: white;
+    background-color: rgb(18, 18, 225);
 
+}
+body.dark-mode .btn:hover{
+  background-color: white;
+  color: black;
 }

@@ -6,7 +6,7 @@ const Award = () => {
       <div className='row'>
         {/* you change according to your choice just like laptop ansd mobile */}
         <div className='col-6 p-5 '>
-          <img src='media\image\largestBroker.svg' />
+          <img src='media\image\largestBroker.svg' className='img-fluid' />
           {/* svg use because you any resolution use but image are not cruppt */}
         </div>
         <div className='col-6 p-5 mt-5'>

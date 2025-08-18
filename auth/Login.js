@@ -1,30 +1,34 @@
-import { useState } from "react";
-import { useNavigate } from "react-router-dom";
-import axios from "axios";
+import React, { useState } from "react";
 
 function Login() {
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
-  const navigate = useNavigate();
+  const [formData, setFormData] = useState({
+    clientId: "",
+    password: ""
+  });
 
-  const handleLogin = async () => {
-    try {
-      const res = await axios.post("http://localhost:5000/api/login", { email, password });
-      localStorage.setItem("token", res.data.token);
-      navigate("/dashboard");
-    } catch (err) {
-      alert("Login failed");
-    }
+  const handleChange = (e) => {
+    setFormData({ ...formData, [e.target.name]: e.target.value });
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    console.log("Login Data:", formData);
+    alert("Login successful! Redirecting to dashboard...");
   };
 
   return (
-    <div>
+    <div style={{ maxWidth: "400px", margin: "50px auto", textAlign: "center" }}>
       <h2>Login</h2>
-      <input placeholder="Email" onChange={e => setEmail(e.target.value)} />
-      <input type="password" placeholder="Password" onChange={e => setPassword(e.target.value)} />
-      <button onClick={handleLogin}>Login</button>
+      <form onSubmit={handleSubmit}>
+        <input type="text" name="clientId" placeholder="Client ID" onChange={handleChange} required /><br /><br />
+        <input type="password" name="password" placeholder="Password" onChange={handleChange} required /><br /><br />
+        <button type="submit">Login</button>
+      </form>
+      <p>Forgot password?</p>
+      <p>Don’t have an account? <a href="/register">Register here</a></p>
     </div>
   );
 }
 
 export default Login;
+

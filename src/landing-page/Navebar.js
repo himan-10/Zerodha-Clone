@@ -85,6 +85,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import Darkmode from "./darkmode/Darkmode";
+import Login from "../../auth/Login";
 
 function Navbar() {
   return (
@@ -141,7 +142,9 @@ function Navbar() {
 
           {/* Dark mode button */}
           <Darkmode />
+          <Login/>
         </div>
+
       </div>
     </nav>
   );
